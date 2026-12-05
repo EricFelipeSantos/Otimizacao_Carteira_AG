@@ -32,10 +32,8 @@ def baixar_dados():
 
         precos = precos["Close"]
 
-        # Cria a pasta, caso não exista
         os.makedirs("dados", exist_ok=True)
 
-        # Salva os dados
         precos.to_csv(caminho)
 
         print("Dados salvos com sucesso!")
@@ -45,10 +43,8 @@ def baixar_dados():
 def gerar_dados():
     precos = baixar_dados()
 
-    # Calcula os retornos diários
     retornos = precos.pct_change().dropna()
 
-    # Separa treinamento e validação
     dados_treino = retornos.iloc[:500]
     dados_validacao = retornos.iloc[500:]
 

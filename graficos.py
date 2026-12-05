@@ -106,4 +106,4 @@ def plotar_experimentos(resultados, fitness_otimo):
     plt.grid(True, alpha=0.3)
     plt.tight_layout()
 
-    plt.show()
+    plt.show() 

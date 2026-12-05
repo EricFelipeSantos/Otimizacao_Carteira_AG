@@ -6,7 +6,7 @@ from funcoes import (
     calcular_risco,
     normalizar,
     calcular_objetivo
-)
+) 
 
 def gerar_individuo(quantidade_acoes, quantidade_selecionadas):
     individuo = np.zeros(quantidade_acoes, dtype=int)

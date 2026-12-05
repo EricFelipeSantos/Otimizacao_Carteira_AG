@@ -15,14 +15,11 @@ from experimentos import executar_experimentos, analisar_resultados
 
 from graficos import plotar_convergencia, plotar_retorno, plotar_risco, plotar_experimentos
 
-# Parâmetros do algoritmo genético
-
 TAMANHO_POPULACAO = 50
 GERACOES = 100
 TAMANHO_TORNEIO = 3
 TAXA_MUTACAO = 0.01
 
-# Parâmetros do problema
 QUANTIDADE_ACOES = 20
 QUANTIDADE_SELECIONADAS = 5
 PESO_RISCO = 0.5

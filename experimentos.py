@@ -41,5 +41,5 @@ def analisar_resultados(resultados):
     print("Melhor fitness:", np.max(resultados))
     print("Pior fitness:", np.min(resultados))
     print("Fitness médio:", np.mean(resultados))
-    print("Desvio padrão:", np.std(resultados))
+    print("Desvio padrão:", np.std(resultados)) 
 

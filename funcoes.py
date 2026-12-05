@@ -1,7 +1,7 @@
 import numpy as np
 
 def calcular_retorno(carteira, dados):
-    retornos_medios = dados.mean()
+    retornos_medios = dados.mean() 
 
     retorno = np.sum(carteira * retornos_medios) / 5
 
